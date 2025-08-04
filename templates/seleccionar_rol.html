@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Selección de Rol</title>
+    <link rel="stylesheet" href="../static/seleccionar_rol.css">
+</head>
+<body>
+    <header class="header">
+        <img src="http://uptlax.edu.mx/wp-content/uploads/2024/08/UPTx-IMAGOTIPO-Institucional-BLANCO-300x88.png" alt="Logo UPTx" class="logo-img">
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>¡Estás a solo un paso!</h2>
+            <p>Selecciona tu tipo de usuario</p>
+        <a href="/login" class="btn btn-jefe">Ingresar como Jefe de Grupo</a>
+        <a href="{{ url_for('login_conserje') }}" class="btn btn-conserje">Ingresar como Conserje</a>
+        <a href="{{ url_for('login_director') }}" class="btn btn-director">Ingresar como Director</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+/* Fondo oscuro con imagen aérea (opcional si usas una imagen de fondo) */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    background-color: rgb(77, 7, 7);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 90%;
+    margin: 40px auto;
+    box-shadow: 0 0 15px rgb(255, 255, 255);
+    text-align: center;
+}
+
+/* Logo */
+.logo-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.logo-container img {
+    width: 200px;
+    height: auto;
+}
+
+/* Título */
+h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* Mensajes flash */
+.flash-message {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.flash-message.error {
+    background-color: #ff4c4c;
+    color: #fff;
+}
+.flash-message.success {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+/* Formularios */
+label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px 40px 12px 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #fcfcfc;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.form-group {
+    position: relative;
+}
+
+.icon, .toggle-password {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+.icon {
+    left: 10px;
+}
+
+.toggle-password {
+    right: 10px;
+    cursor: pointer;
+}
+
+/* Botón */
+button {
+    background-color: #c62828;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover {
+    background-color: #b71c1c;
+}
+
+/* Enlace */
+a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+a:hover {
+    text-decoration: underline;
+}

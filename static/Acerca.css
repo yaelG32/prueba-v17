@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("WhatsApp\ Image\ 2025-07-16\ at\ 3.08.00\ PM.jpeg");
+    margin: 0;
+    color: #ffffff;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-box { 
+    background-color: rgb(243, 243, 243);  /* Fondo negro semitransparente */
+    padding: 40px;
+    border-radius: 30px;
+    max-width: 800px;
+    width: 90%;
+    text-shadow: 2px 2px 4px rgba(122, 40, 40, 0.301);
+    color: #000000;  /* Texto blanco sobre fondo oscuro */
+    backdrop-filter: blur(5px);  /* Efecto de desenfoque */
+    border: 1px solid rgba(255, 254, 254, 0.1);
+    margin: 20px;
+}
+
+/* Alternativa con fondo blanco si prefieres: */
+.content-box-alternativo { 
+    background-color: rgba(255, 255, 255, 0.95);  /* Fondo blanco casi opaco */
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 800px;
+    width: 90%;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    color: #dd0b0b;  /* Texto oscuro sobre fondo claro */
+    margin: 20px;
+}
+
+.navbar {
+    background-color: rgba(139, 0, 0, 0.9);  /* Más transparencia */
+    padding: 15px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.nav-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* Añadir margen superior al contenido para compensar navbar fija */
+.content-box {
+    margin-top: 80px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1, h2 {
+    color: #000000;
+    margin-bottom: 20px;  /* Reducido de 100px */
+    text-shadow: 2px 2px 4px rgba(255, 46, 46, 0.466);
+}
+
+/* Si usas la alternativa blanca, cambia los títulos: */
+.content-box-alternativo h1, 
+.content-box-alternativo h2 {
+    color: #333333;
+    text-shadow: none;
+}
+
+ul {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #ffffff;
+    font-size: 15px;
+    background-color: rgba(73, 60, 60, 0.);
+    border-radius: 160px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}

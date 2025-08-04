@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña</title>
+    <link rel="stylesheet" href="../static/contrasena.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="form-container">
+        <img src="https://uptlax.edu.mx/wp-content/uploads/2024/08/UPTx-IMAGOTIPO-Institucional-BLANCO-300x88.png" alt="Logo UPTx">
+        <h2>Recuperar Contraseña</h2>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <div class="error-message">
+                    {{ messages[0] }}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        <form method="POST">
+            <label for="correo">Correo electrónico:</label>
+            <div class="form-group">
+                <i class="fas fa-envelope icon"></i>
+                <input type="email" name="correo" id="correo" placeholder="Introduce tu correo electrónico" required>
+            </div>
+            <button class="btn" type="submit">Enviar instrucciones</button>
+        </form>
+
+        <div class="back-link">
+            <a href="{{ url_for('seleccionar_rol') }}">Volver al seleccionar rol</a>
+        </div>
+    </div>
+</body>
+</html>
